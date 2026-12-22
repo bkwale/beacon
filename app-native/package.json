@@ -2,11 +2,12 @@
   "name": "beacon-native",
   "version": "1.0.0",
   "private": true,
-  "description": "Beacon native Android shell",
+  "description": "Beacon native Android and iOS shell",
   "dependencies": {
+    "@capacitor-community/background-geolocation": "^1.2.25",
     "@capacitor/android": "^6.1.2",
     "@capacitor/core": "^6.1.2",
-    "@capacitor-community/background-geolocation": "^1.2.25"
+    "@capacitor/ios": "6.2.2"
   },
   "devDependencies": {
     "@capacitor/cli": "^6.1.2"
